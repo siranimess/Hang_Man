@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="game-box">
+            <span class="wrong-guesses">Wrong Guesses:
+                <span class="wrong-guess">0</span> of
+                <span class="max-wrong"></span>
+            </span>
+            <button class="reset-btn">Reset</button>
+            <div class="hangman-body">
+                <span class="base"></span> <!--Base-->
+                <span class="pillar"></span> <!--Pillar-->
+                <span></span>
+                <span></span>
+                <span class="face"></span> <!--Face-->
+                <span class="stomach"></span> <!--Stomach-->
+                <span class="hand-one"></span> <!--Hand--->
+                <span class="hand-two"></span> <!--Hand-->
+                <span id="leg-one"></span> <!--Legs-->
+                <span id="leg-two"></span> <!--Legs-->
+            </div>
+            <div class="guess-word">
+                <p>Guess the fruit name</p>
+                <span class="wordSpotlight"></span>
+            </div>
+            <div class="keyboard-box"></div>
+        </div>
+        <div class="result-box">
+            <h1 class="message">You Win!</h1>
+            <h3>The word was <span class="result-answer">Javascript</span></h3>
+            <button class="new-game-btn">NEW GAME</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
